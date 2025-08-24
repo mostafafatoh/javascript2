@@ -1,0 +1,44 @@
+[{
+"id":1,
+"author":"mostafa",
+"article":"lover",
+"address of articale":"most beatufull girl in the world",
+"contant":"haidy"
+},
+
+{
+"id":2,
+"author":"mostafa",
+"section":"work",
+"address of articale":"unemployee",
+"contant":"needed work"
+
+},
+
+{
+"id":3,
+"author":"mostafa",
+"section":"boring",
+"address of articale":"boring boring",
+"contant":"boring from studay"
+
+},
+
+{
+"id":4,
+"author":"mostafa",
+"section":"home",
+"address of artical":"don't stay all time in home",
+"contant":"home"
+
+},
+
+{
+"id":5,
+"author":"mostafa",
+"section":"sleeping",
+"address of artical":"sleep",
+"contant":"i am not sleeping good this days "
+
+}
+]

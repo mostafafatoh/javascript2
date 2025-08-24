@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Learn JavaScript</title>
+    <script>
+      // Code One not work because the script file work before the element they do the style 
+      document.getElementById("el").style.color = "red";
+    </script>
+    <script>
+      // Code Two work because the event window.load work even the element load after him
+      window.onload = function () {
+        document.getElementById("el").style.color = "red";
+      };
+    </script>
+  </head>
+  <body>
+    <h1 id="el">Page Title</h1>
+    <script>
+      // Code Three work beacuse the element load in page before him so the script in right position in page
+      document.getElementById("el").style.color = "red"; 
+    </script>
+  </body>
+</html>
